@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-08T10:20:18 IST" name="Suite" finished-at="2026-01-08T10:25:28 IST" duration-ms="310384">
+    <groups>
+    </groups>
+    <test started-at="2026-01-08T10:20:18 IST" name="Test" finished-at="2026-01-08T10:25:28 IST" duration-ms="310384">
+      <class name="com.hrm.ninjahrm.createproject.CreateProject_1_Test">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:20:11 IST" name="configBS" finished-at="2026-01-08T10:20:18 IST" duration-ms="7081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:20:18 IST" name="launchBrowser" finished-at="2026-01-08T10:20:47 IST" duration-ms="28396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:20:47 IST" name="loginToApp" finished-at="2026-01-08T10:20:49 IST" duration-ms="2411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createProjectInUITest()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:20:49 IST" name="createProjectInUITest" finished-at="2026-01-08T10:21:19 IST" duration-ms="30081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectInUITest -->
+        <test-method is-config="true" signature="logoutBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:21:19 IST" name="logoutBrowser" finished-at="2026-01-08T10:22:30 IST" duration-ms="70976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutBrowser -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_1_Test@5965d37]" started-at="2026-01-08T10:22:30 IST" name="closeBrowser" finished-at="2026-01-08T10:22:31 IST" duration-ms="1119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.hrm.ninjahrm.createproject.CreateProject_1_Test -->
+      <class name="com.hrm.ninjahrm.createproject.CreateProject_3_Test">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_3_Test@2ab4bc72]" started-at="2026-01-08T10:24:43 IST" name="launchBrowser" finished-at="2026-01-08T10:25:04 IST" duration-ms="21429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_3_Test@2ab4bc72]" started-at="2026-01-08T10:25:04 IST" name="loginToApp" finished-at="2026-01-08T10:25:06 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createProjectInDBTest()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_3_Test@2ab4bc72]" started-at="2026-01-08T10:25:06 IST" name="createProjectInDBTest" finished-at="2026-01-08T10:25:10 IST" duration-ms="4565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectInDBTest -->
+        <test-method is-config="true" signature="logoutBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_3_Test@2ab4bc72]" started-at="2026-01-08T10:25:10 IST" name="logoutBrowser" finished-at="2026-01-08T10:25:27 IST" duration-ms="17085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutBrowser -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_3_Test@2ab4bc72]" started-at="2026-01-08T10:25:27 IST" name="closeBrowser" finished-at="2026-01-08T10:25:28 IST" duration-ms="939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.hrm.ninjahrm.createproject.CreateProject_3_Test -->
+      <class name="com.hrm.ninjahrm.createproject.CreateProject_2_Test">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_2_Test@3de8f619]" started-at="2026-01-08T10:22:31 IST" name="launchBrowser" finished-at="2026-01-08T10:24:16 IST" duration-ms="104581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginToApp()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_2_Test@3de8f619]" started-at="2026-01-08T10:24:16 IST" name="loginToApp" finished-at="2026-01-08T10:24:17 IST" duration-ms="1452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToApp -->
+        <test-method signature="createProjectInBackendTest()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_2_Test@3de8f619]" started-at="2026-01-08T10:24:17 IST" name="createProjectInBackendTest" finished-at="2026-01-08T10:24:26 IST" duration-ms="8876" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProjectInBackendTest -->
+        <test-method is-config="true" signature="logoutBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_2_Test@3de8f619]" started-at="2026-01-08T10:24:26 IST" name="logoutBrowser" finished-at="2026-01-08T10:24:42 IST" duration-ms="15782" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutBrowser -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.hrm.ninjahrm.createproject.CreateProject_2_Test@3de8f619]" started-at="2026-01-08T10:24:42 IST" name="closeBrowser" finished-at="2026-01-08T10:24:43 IST" duration-ms="1022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.hrm.ninjahrm.createproject.CreateProject_2_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
